@@ -48,3 +48,7 @@ Add measured performance and an independently reviewed demonstration before clai
 ---
 
 [JVP / Engineering portfolio](https://github.com/JVP11)
+
+## Numerical benchmark
+
+Run `node benchmark.js` to compare symplectic Euler and velocity Verlet over roughly ten normalized circular orbits at three time steps. Outputs include maximum absolute energy drift, step count and elapsed time. Results are measured when the script runs, not prefilled.
