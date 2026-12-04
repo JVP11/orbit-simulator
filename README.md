@@ -2,7 +2,7 @@
 
 # ORBIT
 
-An interactive browser simulation of normalized two-body gravity using symplectic Euler integration. Explore changes in initial tangential velocity and specific orbital energy.
+An interactive browser simulation of normalized two-body gravity using selectable symplectic Euler or velocity Verlet integration. Explore changes in initial tangential velocity and specific orbital energy.
 
 **Stack:** JavaScript / Canvas · **Stage:** Educational prototype · **Origin:** AI-assisted engineering lab
 
@@ -33,9 +33,13 @@ Educational model with a fixed central body, normalized units and finite time st
 
 [![Verify](https://github.com/JVP11/orbit-simulator/actions/workflows/verify.yml/badge.svg)](https://github.com/JVP11/orbit-simulator/actions/workflows/verify.yml)
 
-JavaScript syntax check only; numerical accuracy and browser interaction are not covered.
+JavaScript syntax plus circular-orbit numerical smoke checks; browser interaction is not covered.
 
 See the Verify workflow.
+
+## Numerical integration
+
+Open `index.html` and choose velocity Verlet or symplectic Euler. Reset to compare initial speeds and specific energy. Run `node test_physics.js` to check circular-orbit closure, energy drift and invalid inputs. The central mass is fixed; no multi-body model or physical validation is claimed.
 
 ## Next steps
 
