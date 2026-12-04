@@ -27,11 +27,19 @@ Move the speed slider and select Reset orbit to compare trajectories. No install
 
 ## Constraints & validation
 
-Educational model with a fixed central body, normalized units and finite time steps. Not a real ephemeris or mission planning tool. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
+Educational model with a fixed central body, normalized units and finite time steps. Not a real ephemeris or mission planning tool. See the verification section for automated checks; full runtime validation is not recorded. Header graphics illustrate concepts, not measured outputs.
+
+## Verification
+
+[![Verify](https://github.com/JVP11/orbit-simulator/actions/workflows/verify.yml/badge.svg)](https://github.com/JVP11/orbit-simulator/actions/workflows/verify.yml)
+
+JavaScript syntax check only; numerical accuracy and browser interaction are not covered.
+
+See the Verify workflow.
 
 ## Next steps
 
-Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+Add measured performance and an independently reviewed demonstration before claiming production readiness.
 
 ---
 
