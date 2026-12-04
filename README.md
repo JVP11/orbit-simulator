@@ -1,21 +1,38 @@
+![ORBIT — TWO-BODY PHYSICS LAB](assets/header.svg)
+
 # ORBIT
 
-**Interactive idealised two-body orbit** · Engineering Labs / JVP
+An interactive browser simulation of normalized two-body gravity using symplectic Euler integration. Explore changes in initial tangential velocity and specific orbital energy.
 
-## Overview
+**Stack:** JavaScript / Canvas · **Stage:** Educational prototype · **Origin:** AI-assisted engineering lab
 
-Interactive idealised two-body orbit. This is a small educational prototype developed with AI assistance; it is not a production-certified system.
+## Architecture
+
+```text
+Initial conditions → integration → trajectory
+```
 
 ## Quick start
 
-Clone this repository and enter its directory.
+```bash
+git clone https://github.com/JVP11/orbit-simulator.git
+cd orbit-simulator
+```
 
-Run: `Open index.html in a browser`.
+Open `index.html` in a modern browser.
 
-## Scope
+## Expected behavior
 
-Entry point: `index.html`. Adjust speed and reset to compare trajectories. The model uses normalized units, not real ephemerides.
+Move the speed slider and select Reset orbit to compare trajectories. No installation is required.
 
-## Status
+## Constraints & validation
 
-Initial prototype. Runtime validation and expanded tests are pending.
+Educational model with a fixed central body, normalized units and finite time steps. Not a real ephemeris or mission planning tool. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
+
+## Next steps
+
+Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+
+---
+
+[JVP / Engineering portfolio](https://github.com/JVP11)
